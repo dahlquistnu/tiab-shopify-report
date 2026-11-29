@@ -1,7 +1,7 @@
 {
   "kind": "orders",
-  "started_at": "2026-11-29T08:00:06+00:00",
-  "duration_seconds": 11.3,
+  "started_at": "2026-11-29T09:00:08+00:00",
+  "duration_seconds": 11.1,
   "status": "ok",
   "fatal_error": null,
   "legs": {
