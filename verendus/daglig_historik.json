@@ -1989,10 +1989,16 @@
     "2026-12-02T01:30:05+00:00",
     "2026-12-02T01:30:06+00:00",
     "2026-12-02T01:45:06+00:00",
-    "2026-12-02T02:00:09+00:00"
+    "2026-12-02T02:00:09+00:00",
+    "2026-12-02T02:05:03+00:00",
+    "2026-12-02T02:15:07+00:00",
+    "2026-12-02T02:30:05+00:00",
+    "2026-12-02T02:30:06+00:00",
+    "2026-12-02T02:45:06+00:00",
+    "2026-12-02T03:00:15+00:00"
    ],
    "orders": {
-    "korningar": 13,
+    "korningar": 17,
     "fetched": 0,
     "synced": 0,
     "behover_manuell": 0,
@@ -2000,19 +2006,19 @@
     "vantar": 0
    },
    "products": {
-    "korningar": 2,
+    "korningar": 4,
     "uppdaterade": 0,
-    "unchanged": 0,
+    "unchanged": 12926,
     "skapade_utkast": 0,
-    "lager_pa_frammande": 0,
+    "lager_pa_frammande": 148,
     "errors": 0,
     "variant_index_failed": 0,
-    "saknas_i_butiken": 0,
-    "dubbletter_i_verendus": 0,
-    "campaign_price": 0
+    "saknas_i_butiken": 7338,
+    "dubbletter_i_verendus": 2,
+    "campaign_price": 735
    }
   }
  },
- "uppdaterad": "2026-12-02T02:00:09+00:00",
+ "uppdaterad": "2026-12-02T03:00:16+00:00",
  "version": 2
 }
