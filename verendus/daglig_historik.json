@@ -2005,18 +2005,36 @@
   },
   "2026-12-13": {
    "_sedda": [
-    "2026-12-12T23:00:10+00:00"
+    "2026-12-12T23:00:10+00:00",
+    "2026-12-12T23:00:11+00:00",
+    "2026-12-12T23:15:07+00:00",
+    "2026-12-12T23:30:06+00:00",
+    "2026-12-12T23:30:07+00:00",
+    "2026-12-12T23:45:04+00:00",
+    "2026-12-13T00:00:15+00:00"
    ],
    "orders": {
-    "korningar": 1,
-    "fetched": 0,
-    "synced": 0,
+    "korningar": 5,
+    "fetched": 1,
+    "synced": 1,
     "behover_manuell": 0,
     "errors": 0,
     "vantar": 0
+   },
+   "products": {
+    "korningar": 2,
+    "uppdaterade": 0,
+    "unchanged": 0,
+    "skapade_utkast": 0,
+    "lager_pa_frammande": 0,
+    "errors": 0,
+    "variant_index_failed": 0,
+    "saknas_i_butiken": 0,
+    "dubbletter_i_verendus": 0,
+    "campaign_price": 0
    }
   }
  },
- "uppdaterad": "2026-12-12T23:00:10+00:00",
+ "uppdaterad": "2026-12-13T00:00:19+00:00",
  "version": 2
 }
