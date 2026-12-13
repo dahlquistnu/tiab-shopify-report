@@ -1,14 +1,14 @@
 {
   "kind": "orders",
-  "started_at": "2026-12-13T17:00:11+00:00",
-  "duration_seconds": 7.6,
+  "started_at": "2026-12-13T18:00:11+00:00",
+  "duration_seconds": 4.5,
   "status": "ok",
   "fatal_error": null,
   "legs": {
     "orders": {
-      "fetched": 4,
-      "synced": 1,
-      "skipped": 1,
+      "fetched": 2,
+      "synced": 0,
+      "skipped": 0,
       "skipped_makulerad": 0,
       "skipped_test": 0,
       "skipped_tomma": 0,
